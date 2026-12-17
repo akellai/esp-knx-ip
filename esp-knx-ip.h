@@ -49,15 +49,8 @@
 #include "Arduino.h"
 #include <EEPROM.h>
 
-#if defined(ESP8266)
 #include <ESP8266WiFi.h>
 #include <ESP8266WebServer.h>
-#elif defined(ESP32)
-#include <WiFi.h>
-#include <WebServer.h>
-#else
-#error "Only ESP8266 or ESP32 are supported"
-#endif
 
 #include <WiFiUdp.h>
 
